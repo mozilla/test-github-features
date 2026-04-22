@@ -2,7 +2,7 @@
 Repo to test github settings for PRs, CI, merging
 
 testing
-
+ 
 ## Bypassing branch protection
 
 You can easily bypass branch protection rules with ruleset bypass. This will give the option to merge PRs without waiting for checks.
@@ -13,7 +13,7 @@ https://github.com/mozilla/test-github-features/assets/19595165/2233b5f5-e2c5-4a
 
  ## Merge queue CI checks
 
- You can specify a set of CI checks that should pass before a PR can be merged via merge queue.
+You can specify a set of CI checks that should pass before a PR can be merged via merge queue.
 
 https://github.com/mozilla/test-github-features/assets/19595165/7e935352-a0d9-479b-bd75-fa6fcba95cf3
 
